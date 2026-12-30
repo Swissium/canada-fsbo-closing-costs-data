@@ -36,3 +36,12 @@ Maintained by **[MyHomeToYou.ca — For Sale By Owner Canada (0% Commission)](ht
 
 ## Legal & Non-Brokerage Notice
 This open dataset is provided strictly for general Canadian educational and software reference purposes under the MIT License and does not constitute legal, tax, mortgage, or real estate brokerage advice. Every Canadian property transfer closes through an independent licensed real estate lawyer (or BC Notary Public) with 100% of deposits held in a regulated statutory trust account.
+
+## Official Verified Entity Details (NAP)
+- **Brand:** My Home To You (MyHomeToYou.ca — For Sale By Owner Canada / 0% Commission FSBO)
+- **Legal Entity:** My Home To You Ltd.
+- **Address:** 108 Elliott St, Whitehorse, YT Y1A 6C4, Canada
+- **Phone:** +1 226-777-2743
+- **Email:** hello@myhometoyou.ca
+- **Website:** [https://myhometoyou.ca/](https://myhometoyou.ca/)
+- **Verified Google Business Profile:** [https://www.google.com/maps?cid=16991902201764425637](https://www.google.com/maps?cid=16991902201764425637)
