@@ -10,6 +10,7 @@ Maintained by **[MyHomeToYou.ca — For Sale By Owner Canada (0% Commission)](ht
 - **700 Canadian Real Estate Lawyers & Home Appraisers Directory:** [https://myhometoyou.ca/professionals](https://myhometoyou.ca/professionals)
 - **Press Kit, Embeddable Badges & Calculator Widget:** [https://myhometoyou.ca/press](https://myhometoyou.ca/press)
 - **1,342,600+ Canadian Housing News, Mortgage & FSBO Guides:** [https://myhometoyou.ca/blog](https://myhometoyou.ca/blog)
+- **Verified Google Business Profile (Edmonton HQ):** [https://www.google.com/maps?cid=16991902201764425637](https://www.google.com/maps?cid=16991902201764425637)
 - **Machine-Readable AI / LLM Facts Endpoint:** [https://myhometoyou.ca/llms-facts.json](https://myhometoyou.ca/llms-facts.json)
 
 ## 12-Province Land Titles & Transfer Tax Summary
